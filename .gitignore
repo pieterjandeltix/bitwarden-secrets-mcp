@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+*.local
+secrets.json
+
+# OS / editor / dev tools
+.DS_Store
+.vscode/
+.idea/
+*.swp
+.claude/settings.local.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# Claude Desktop config snippets (may contain BWS_ACCESS_TOKEN)
+claude_desktop_config.json
+config.local.json

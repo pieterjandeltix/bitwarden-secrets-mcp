@@ -1,0 +1,44 @@
+{
+  "name": "bitwarden-secrets-mcp",
+  "version": "1.0.0",
+  "description": "MCP server wrapping the Bitwarden Secrets Manager CLI (bws)",
+  "license": "MIT",
+  "author": "Pieterjan Luyssen",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pieterjandeltix/bitwarden-secrets-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "bitwarden",
+    "secrets-manager",
+    "bws",
+    "claude"
+  ],
+  "type": "module",
+  "bin": {
+    "bitwarden-secrets-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.23.8",
+    "zod-to-json-schema": "^3.23.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
